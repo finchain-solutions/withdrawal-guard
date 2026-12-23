@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "withdrawal-guard"
+version = "0.1.0"
+description = "Withdrawal policy engine for crypto platforms: limits, cooling-off, human approvals, transaction decoding and a kill switch in front of the signer"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "FinChain Solutions" }]
+dependencies = ["cryptography>=42"]
+
+[project.scripts]
+wdguard = "wdguard.cli:main"
+
+[tool.setuptools]
+packages = ["wdguard"]
