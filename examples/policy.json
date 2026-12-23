@@ -1,0 +1,65 @@
+{
+  "deployment": "example",
+  "wallets": {
+    "hot-1": [
+      8453
+    ]
+  },
+  "assets": {
+    "USDC": {
+      "chain_id": 8453,
+      "contract": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "decimals": 6,
+      "usd_price": "1"
+    },
+    "ETH": {
+      "chain_id": 8453,
+      "contract": null,
+      "decimals": 18,
+      "usd_price": "3000"
+    }
+  },
+  "limits": {
+    "per_withdrawal_usd": "250000",
+    "customer_24h_usd": "500000",
+    "global_1h_usd": "300000",
+    "global_24h_usd": "1000000",
+    "global_1h_count": 100
+  },
+  "new_address_hold_s": 86400,
+  "large": {
+    "from_usd": "10000",
+    "cooling_off_s": 86400,
+    "reconfirm": true
+  },
+  "approvals": [
+    {
+      "from_usd": "10000",
+      "approvers": 1
+    },
+    {
+      "from_usd": "100000",
+      "approvers": 2
+    }
+  ],
+  "approvers": {
+    "alice": "1111111111111111111111111111111111111111111111111111111111111111",
+    "bob": "2222222222222222222222222222222222222222222222222222222222222222",
+    "carol": "3333333333333333333333333333333333333333333333333333333333333333"
+  },
+  "change": {
+    "approvers": 2,
+    "delay_s": 86400
+  },
+  "unfreeze": {
+    "approvers": 2
+  },
+  "breaker": {
+    "denials": 5,
+    "window_s": 600
+  },
+  "max_fee_native": {
+    "8453": "0.01"
+  },
+  "permit_ttl_s": 300
+}
